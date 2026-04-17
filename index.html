@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Velmora – Premium luxury supercars engineered for those who demand absolute power, precision, and prestige. Own the road.">
+    <meta name="keywords" content="Velmora, luxury cars, supercars, premium automotive, performance vehicles">
+    <title>Velmora – Own The Road | Premium Luxury Supercars</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Montserrat:wght@300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- ===================== PRELOADER ===================== -->
+    <div id="preloader">
+        <div class="preloader-inner">
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring"></div>
+            <div class="preloader-ring"></div>
+            <h1 class="preloader-logo">VELMORA</h1>
+            <p class="preloader-tagline">LOADING POWER...</p>
+        </div>
+    </div>
+
+    <!-- ===================== CURSOR GLOW ===================== -->
+    <div id="cursor-glow"></div>
+
+    <!-- ===================== PARTICLES CANVAS ===================== -->
+    <canvas id="particles-canvas"></canvas>
+
+    <!-- ===================== NAVIGATION ===================== -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" id="nav-logo">
+                <span class="logo-accent">V</span>ELMORA
+            </a>
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                <li><a href="#models" class="nav-link" data-section="models">Models</a></li>
+                <li><a href="#performance" class="nav-link" data-section="performance">Performance</a></li>
+                <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+                <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+            </ul>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- ===================== HERO SECTION ===================== -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1544636331-e26879cd4d9b?q=80&w=1920&auto=format&fit=crop"
+                alt="Velmora luxury supercar" class="hero-bg-img">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <div class="hero-badge reveal-up">
+                <span class="badge-line"></span>
+                <span>PREMIUM ENGINEERING</span>
+                <span class="badge-line"></span>
+            </div>
+            <h1 class="hero-title">
+                <span class="reveal-up" style="animation-delay: 0.2s;">VELMORA</span>
+                <span class="hero-separator reveal-up" style="animation-delay: 0.4s;"></span>
+                <span class="hero-subtitle-text reveal-up" style="animation-delay: 0.6s;">OWN THE ROAD</span>
+            </h1>
+            <p class="hero-description reveal-up" style="animation-delay: 0.8s;">
+                Where raw power meets refined luxury. Engineered for those who refuse to follow — only lead.
+            </p>
+            <a href="#models" class="btn btn-primary hero-cta reveal-up" style="animation-delay: 1s;" id="hero-cta">
+                <span class="btn-text">Explore the Power</span>
+                <span class="btn-glow"></span>
+                <span class="btn-ripple"></span>
+            </a>
+        </div>
+        <div class="hero-scroll-indicator reveal-up" style="animation-delay: 1.2s;">
+            <div class="scroll-mouse">
+                <div class="scroll-wheel"></div>
+            </div>
+            <span>SCROLL DOWN</span>
+        </div>
+    </section>
+
+    <!-- ===================== MODELS SECTION ===================== -->
+    <section id="models" class="section models-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label scroll-reveal">OUR LINEUP</span>
+                <h2 class="section-title scroll-reveal">
+                    <span class="animated-underline">UNLEASH THE BEASTS</span>
+                </h2>
+                <p class="section-desc scroll-reveal">Three icons of unmatched power, precision, and prestige.</p>
+            </div>
+            <div class="models-grid">
+                <!-- Model Card 1 -->
+                <div class="model-card scroll-reveal" id="model-card-1">
+                    <div class="model-card-inner">
+                        <div class="model-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1603584173870-7f23fdae1b7a?q=80&w=800&auto=format&fit=crop"
+                                alt="Velmora Phantom GT" class="model-img" loading="lazy">
+                            <div class="model-img-overlay"></div>
+                        </div>
+                        <div class="model-info">
+                            <span class="model-badge">NEW 2026</span>
+                            <h3 class="model-name">PHANTOM GT</h3>
+                            <p class="model-specs">5.2L V10 · 640 HP · 0-100 in 2.9s</p>
+                            <div class="model-price">FROM $385,000</div>
+                            <a href="#" class="btn btn-outline model-btn" id="view-phantom">
+                                <span class="btn-text">View Beast</span>
+                                <span class="btn-ripple"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Model Card 2 -->
+                <div class="model-card scroll-reveal" id="model-card-2">
+                    <div class="model-card-inner">
+                        <div class="model-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?q=80&w=800&auto=format&fit=crop"
+                                alt="Velmora Vortex RS" class="model-img" loading="lazy">
+                            <div class="model-img-overlay"></div>
+                        </div>
+                        <div class="model-info">
+                            <span class="model-badge">FLAGSHIP</span>
+                            <h3 class="model-name">VORTEX RS</h3>
+                            <p class="model-specs">6.5L V12 · 830 HP · 0-100 in 2.4s</p>
+                            <div class="model-price">FROM $520,000</div>
+                            <a href="#" class="btn btn-outline model-btn" id="view-vortex">
+                                <span class="btn-text">View Beast</span>
+                                <span class="btn-ripple"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Model Card 3 -->
+                <div class="model-card scroll-reveal" id="model-card-3">
+                    <div class="model-card-inner">
+                        <div class="model-img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?q=80&w=800&auto=format&fit=crop"
+                                alt="Velmora Apex EV" class="model-img" loading="lazy">
+                            <div class="model-img-overlay"></div>
+                        </div>
+                        <div class="model-info">
+                            <span class="model-badge">ELECTRIC</span>
+                            <h3 class="model-name">APEX EV</h3>
+                            <p class="model-specs">Tri-Motor · 1,020 HP · 0-100 in 1.9s</p>
+                            <div class="model-price">FROM $680,000</div>
+                            <a href="#" class="btn btn-outline model-btn" id="view-apex">
+                                <span class="btn-text">View Beast</span>
+                                <span class="btn-ripple"></span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== PERFORMANCE SECTION ===================== -->
+    <section id="performance" class="section performance-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label scroll-reveal">RAW POWER</span>
+                <h2 class="section-title scroll-reveal">
+                    <span class="animated-underline">DOMINATE EVERY METRIC</span>
+                </h2>
+                <p class="section-desc scroll-reveal">Numbers that speak louder than words. Performance that defies
+                    limits.</p>
+            </div>
+
+            <!-- Stats Grid -->
+            <div class="stats-grid">
+                <div class="stat-card scroll-reveal" id="stat-speed">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="28" stroke="currentColor" stroke-width="2" opacity="0.3" />
+                            <path d="M32 8 L32 16 M56 32 L48 32 M32 56 L32 48 M8 32 L16 32" stroke="currentColor"
+                                stroke-width="2" stroke-linecap="round" />
+                            <path d="M32 32 L44 20" stroke="#00C853" stroke-width="3" stroke-linecap="round" />
+                            <circle cx="32" cy="32" r="4" fill="#00C853" />
+                        </svg>
+                    </div>
+                    <div class="stat-value" data-target="2.4" data-suffix="s" data-decimal="1">0</div>
+                    <div class="stat-label">0-100 KM/H</div>
+                    <div class="stat-bar">
+                        <div class="stat-bar-fill" data-width="95"></div>
+                    </div>
+                </div>
+                <div class="stat-card scroll-reveal" id="stat-hp">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M32 8 L38 28 L52 28 L40 40 L46 56 L32 44 L18 56 L24 40 L12 28 L26 28 Z"
+                                stroke="currentColor" stroke-width="2" fill="none" opacity="0.3" />
+                            <path d="M32 16 L36 28 L46 28 L38 36 L42 48 L32 40 L22 48 L26 36 L18 28 L28 28 Z"
+                                fill="#00C853" opacity="0.8" />
+                        </svg>
+                    </div>
+                    <div class="stat-value" data-target="1020" data-suffix=" HP" data-decimal="0">0</div>
+                    <div class="stat-label">MAX HORSEPOWER</div>
+                    <div class="stat-bar">
+                        <div class="stat-bar-fill" data-width="100"></div>
+                    </div>
+                </div>
+                <div class="stat-card scroll-reveal" id="stat-torque">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <circle cx="32" cy="32" r="20" stroke="currentColor" stroke-width="2" opacity="0.3" />
+                            <circle cx="32" cy="32" r="12" stroke="#00C853" stroke-width="2" />
+                            <path d="M32 20 A12 12 0 0 1 44 32" stroke="#00C853" stroke-width="4"
+                                stroke-linecap="round" />
+                            <circle cx="32" cy="32" r="4" fill="#00C853" />
+                        </svg>
+                    </div>
+                    <div class="stat-value" data-target="1050" data-suffix=" Nm" data-decimal="0">0</div>
+                    <div class="stat-label">PEAK TORQUE</div>
+                    <div class="stat-bar">
+                        <div class="stat-bar-fill" data-width="90"></div>
+                    </div>
+                </div>
+                <div class="stat-card scroll-reveal" id="stat-topspeed">
+                    <div class="stat-icon">
+                        <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <path d="M8 40 Q32 8 56 40" stroke="currentColor" stroke-width="2" fill="none"
+                                opacity="0.3" />
+                            <path d="M16 38 L48 38" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                opacity="0.3" />
+                            <path d="M32 38 L42 22" stroke="#00C853" stroke-width="3" stroke-linecap="round" />
+                            <circle cx="32" cy="38" r="4" fill="#00C853" />
+                        </svg>
+                    </div>
+                    <div class="stat-value" data-target="355" data-suffix=" km/h" data-decimal="0">0</div>
+                    <div class="stat-label">TOP SPEED</div>
+                    <div class="stat-bar">
+                        <div class="stat-bar-fill" data-width="88"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Performance Visual -->
+            <div class="performance-visual scroll-reveal">
+                <div class="perf-card">
+                    <div class="perf-card-icon">⚡</div>
+                    <h3>INSTANT RESPONSE</h3>
+                    <p>Launch control with adaptive traction for explosive acceleration off the line.</p>
+                </div>
+                <div class="perf-card">
+                    <div class="perf-card-icon">🏎️</div>
+                    <h3>TRACK PRECISION</h3>
+                    <p>Active aerodynamics and carbon ceramic brakes for unmatched cornering grip.</p>
+                </div>
+                <div class="perf-card">
+                    <div class="perf-card-icon">🔧</div>
+                    <h3>BESPOKE TUNING</h3>
+                    <p>Personalize every parameter — suspension, throttle mapping, exhaust note.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE SECTION ===================== -->
+    <section id="experience" class="section experience-section">
+        <div class="parallax-bg" data-speed="0.3">
+            <img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?q=80&w=1920&auto=format&fit=crop"
+                alt="Luxury car experience" class="parallax-img" loading="lazy">
+        </div>
+        <div class="experience-overlay"></div>
+        <div class="container experience-content">
+            <div class="experience-text">
+                <span class="section-label scroll-reveal">THE VELMORA WAY</span>
+                <h2 class="experience-title scroll-reveal">
+                    <span class="animated-underline">AN EXPERIENCE</span><br>
+                    <span class="experience-highlight scroll-reveal">BEYOND DRIVING</span>
+                </h2>
+                <p class="experience-desc scroll-reveal">
+                    Every Velmora is a masterpiece — hand-crafted, meticulously designed, and relentlessly tested.
+                    From the whisper of hand-stitched Italian leather to the roar of a precision-tuned engine,
+                    this is automotive artistry in its purest form.
+                </p>
+                <div class="experience-features scroll-reveal">
+                    <div class="exp-feature">
+                        <span class="exp-feature-number">01</span>
+                        <div>
+                            <h4>HANDCRAFTED INTERIORS</h4>
+                            <p>Italian leather, Alcantara, and carbon fiber — every surface tells a story.</p>
+                        </div>
+                    </div>
+                    <div class="exp-feature">
+                        <span class="exp-feature-number">02</span>
+                        <div>
+                            <h4>BESPOKE CUSTOMIZATION</h4>
+                            <p>Over 300 custom options to make your Velmora truly one-of-a-kind.</p>
+                        </div>
+                    </div>
+                    <div class="exp-feature">
+                        <span class="exp-feature-number">03</span>
+                        <div>
+                            <h4>CONCIERGE SERVICE</h4>
+                            <p>Dedicated personal advisor from configuration to delivery and beyond.</p>
+                        </div>
+                    </div>
+                </div>
+                <a href="#contact" class="btn btn-primary scroll-reveal" id="experience-cta">
+                    <span class="btn-text">Begin Your Journey</span>
+                    <span class="btn-glow"></span>
+                    <span class="btn-ripple"></span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== CONTACT SECTION ===================== -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-label scroll-reveal">GET IN TOUCH</span>
+                <h2 class="section-title scroll-reveal">
+                    <span class="animated-underline">COMMAND YOUR VELMORA</span>
+                </h2>
+                <p class="section-desc scroll-reveal">Ready to own the ultimate machine? Reach out and our specialists
+                    will guide you.</p>
+            </div>
+            <div class="contact-grid">
+                <form class="contact-form scroll-reveal" id="contact-form">
+                    <div class="form-group">
+                        <div class="input-wrapper">
+                            <input type="text" id="contact-name" name="name" required autocomplete="name">
+                            <label for="contact-name">Full Name</label>
+                            <span class="input-glow"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-wrapper">
+                            <input type="email" id="contact-email" name="email" required autocomplete="email">
+                            <label for="contact-email">Email Address</label>
+                            <span class="input-glow"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-wrapper">
+                            <input type="tel" id="contact-phone" name="phone" autocomplete="tel">
+                            <label for="contact-phone">Phone Number</label>
+                            <span class="input-glow"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <div class="input-wrapper">
+                            <select id="contact-model" name="model" required>
+                                <option value="" disabled selected></option>
+                                <option value="phantom-gt">Phantom GT</option>
+                                <option value="vortex-rs">Vortex RS</option>
+                                <option value="apex-ev">Apex EV</option>
+                            </select>
+                            <label for="contact-model">Interested Model</label>
+                            <span class="input-glow"></span>
+                        </div>
+                    </div>
+                    <div class="form-group form-group-full">
+                        <div class="input-wrapper">
+                            <textarea id="contact-message" name="message" rows="4" required></textarea>
+                            <label for="contact-message">Your Message</label>
+                            <span class="input-glow"></span>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit" id="submit-btn">
+                        <span class="btn-text">Send Inquiry</span>
+                        <span class="btn-glow"></span>
+                        <span class="btn-ripple"></span>
+                        <span class="btn-loader"></span>
+                    </button>
+                    <div class="form-status" id="form-status"></div>
+                </form>
+                <div class="contact-info scroll-reveal">
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                                <circle cx="12" cy="10" r="3" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>HEADQUARTERS</h4>
+                            <p>1 Velmora Drive, Maranello<br>Modena, Italy 41053</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>DIRECT LINE</h4>
+                            <p>+39 0536 949 111<br>Available 24/7</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-card">
+                        <div class="info-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                <polyline points="22,6 12,13 2,6" />
+                            </svg>
+                        </div>
+                        <div>
+                            <h4>EMAIL</h4>
+                            <p>concierge@velmora.com<br>sales@velmora.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo"><span class="logo-accent">V</span>ELMORA</a>
+                    <p class="footer-desc">Engineering automotive perfection since 1963. Every Velmora is a testament to
+                        the relentless pursuit of power, precision, and prestige.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Instagram" id="social-instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5" />
+                                <circle cx="12" cy="12" r="5" />
+                                <circle cx="17.5" cy="6.5" r="1.5" fill="currentColor" stroke="none" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube" id="social-youtube">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.13C5.12 19.56 12 19.56 12 19.56s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z" />
+                                <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="currentColor"
+                                    stroke="none" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter" id="social-twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path
+                                    d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>EXPLORE</h4>
+                    <ul>
+                        <li><a href="#models">Models</a></li>
+                        <li><a href="#performance">Performance</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>SERVICES</h4>
+                    <ul>
+                        <li><a href="#">Configurator</a></li>
+                        <li><a href="#">Test Drive</a></li>
+                        <li><a href="#">Maintenance</a></li>
+                        <li><a href="#">Financing</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>LEGAL</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Cookie Settings</a></li>
+                        <li><a href="#">Accessibility</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Velmora. All rights reserved. Engineered in Italy.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ===================== CHATBASE CHATBOT ===================== -->
+    <!-- 
+        IMPORTANT: Replace 'YOUR_CHATBOT_ID' below with your actual Chatbase Chatbot ID.
+        You can find it in your Chatbase dashboard at https://www.chatbase.co
+    -->
+    <script>
+        window.chatbaseConfig = {
+            chatbotId: "YOUR_CHATBOT_ID",
+        }
+    </script>
+    <script
+        src="https://www.chatbase.co/embed.min.js"
+        id="YOUR_CHATBOT_ID"
+        defer>
+    </script>
+
+    <!-- Chatbase User Identity Verification (Client-Side) -->
+    <!-- 
+        This code calls your server to get a JWT token and identifies the user with Chatbase.
+        You need a backend server endpoint that signs the JWT using your CHATBOT_IDENTITY_SECRET.
+        
+        SERVER CODE (Node.js) — run this on your backend:
+        ─────────────────────────────────────────────────
+        const jwt = require('jsonwebtoken');
+        const secret = process.env.CHATBOT_IDENTITY_SECRET;
+        const user = await getSignedInUser();
+        const token = jwt.sign(
+            { 
+                user_id: user.id,
+                email: user.email,
+                stripe_accounts: user.stripe_accounts,
+            }, 
+            secret, 
+            { expiresIn: '1h' }
+        );
+        // Return this token to the client via an API endpoint
+        
+        Then update the getUserTokenFromServer() function below with your API endpoint URL.
+    -->
+    <script>
+        // Fetch JWT token from your backend server
+        async function getUserTokenFromServer() {
+            try {
+                // TODO: Replace with your actual server endpoint URL
+                const response = await fetch('/api/auth/chatbase-token', {
+                    method: 'GET',
+                    credentials: 'include',
+                    headers: { 'Content-Type': 'application/json' }
+                });
+                if (!response.ok) throw new Error('Failed to fetch token');
+                const data = await response.json();
+                return data.token;
+            } catch (error) {
+                console.warn('Chatbase identity: User not authenticated or token fetch failed.', error);
+                return null;
+            }
+        }
+
+        // Identify user with Chatbase when chatbot is ready
+        window.addEventListener('load', async () => {
+            // Small delay to ensure Chatbase is initialized
+            setTimeout(async () => {
+                if (typeof window.chatbase === 'function') {
+                    try {
+                        const token = await getUserTokenFromServer();
+                        if (token) {
+                            window.chatbase('identify', { token });
+                            console.log('Chatbase: User identified successfully.');
+                        }
+                    } catch (err) {
+                        console.warn('Chatbase: Identity verification skipped.', err);
+                    }
+                }
+            }, 2000);
+        });
+    </script>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
